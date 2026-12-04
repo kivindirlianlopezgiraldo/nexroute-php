@@ -1,0 +1,476 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8" />
+<title>GA7-220501096-AA4-EV02-EV03 — NexRoute Multi-Modal</title>
+<style>
+  /* Configuración de página equivalente a márgenes de 2,5 cm y 3 cm. */
+  @page { size: A4; margin: 2.5cm 3cm 2.5cm 3cm; }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  /* Tipografía académica: Arial, texto justificado y espaciado amplio. */
+  body { font-family: Arial, Helvetica, sans-serif; font-size: 11.5pt; line-height: 1.5; color: #000; text-align: justify; }
+  p { margin: 0 0 8pt; }
+  h2 { font-size: 13pt; font-weight: bold; text-align: left; margin: 18pt 0 8pt; page-break-after: avoid; }
+  h3 { font-size: 11.5pt; font-weight: bold; text-align: left; margin: 12pt 0 6pt; page-break-after: avoid; }
+  h4 { font-size: 11pt; font-weight: bold; text-align: left; margin: 10pt 0 4pt; page-break-after: avoid; }
+  ul, ol { margin: 0 0 8pt 18pt; }
+  li { margin: 0 0 4pt; text-align: justify; }
+  /* Portada centrada. */
+  .portada { min-height: 232mm; display: flex; flex-direction: column; align-items: center; text-align: center; page-break-after: always; }
+  .portada .etiqueta { font-weight: bold; text-transform: uppercase; font-size: 11.5pt; margin-top: 22pt; }
+  .portada .valor { font-size: 11.5pt; margin-top: 4pt; text-transform: uppercase; }
+  .portada .etiqueta:first-child { margin-top: 0; }
+  /* Tablas sobrias con borde sencillo. */
+  table.tabla { width: 100%; border-collapse: collapse; margin: 6pt 0 12pt; font-size: 9.5pt; line-height: 1.35; text-align: left; page-break-inside: auto; }
+  table.tabla th { border: 0.75pt solid #7f7f7f; background: #e7e6e6; font-weight: bold; padding: 4pt 6pt; vertical-align: top; }
+  table.tabla td { border: 0.75pt solid #7f7f7f; padding: 4pt 6pt; vertical-align: top; }
+  .centro { text-align: center; }
+  .enlace { word-break: break-all; }
+  /* Avisos con borde sencillo. */
+  .aviso { border: 0.75pt solid #7f7f7f; padding: 7pt 9pt; margin: 8pt 0 12pt; font-size: 10pt; page-break-inside: avoid; }
+  .firma { margin-top: 30pt; text-align: center; font-size: 10pt; }
+  code { font-family: "Courier New", Courier, monospace; font-size: 9.5pt; }
+  pre { font-family: "Courier New", Courier, monospace; font-size: 8pt; line-height: 1.3; border: 0.75pt solid #7f7f7f; background: #f4f4f4; padding: 6pt 8pt; margin: 6pt 0 10pt; white-space: pre-wrap; text-align: left; page-break-inside: auto; }
+  /* Figuras y capturas: se limita la altura para que el pie no quede solo. */
+  figure { margin: 8pt 0 12pt; page-break-inside: avoid; text-align: center; }
+  figure img { max-width: 100%; max-height: 150mm; width: auto; border: 0.75pt solid #9a9a9a; }
+  .figura-doble img { max-height: 100mm; }
+  figcaption { font-size: 9pt; color: #333; margin-top: 4pt; text-align: center; }
+  /* Separador de secciones principales. */
+  .nueva-pagina { page-break-before: always; }
+  /* Índice sin numeración visible. */
+  .indice { margin: 0 0 8pt 0; list-style: none; }
+  .indice li { margin-bottom: 5pt; }
+  .indice .nivel2 { margin-left: 16pt; font-size: 10.5pt; }
+  /* Etiqueta de evidencia. */
+  .etiqueta-ev { display: inline-block; border: 0.75pt solid #7f7f7f; background: #e7e6e6; font-size: 8.5pt; font-weight: bold; padding: 2pt 6pt; margin-bottom: 6pt; }
+</style>
+</head>
+<body>
+
+<!-- ============================ PORTADA ============================ -->
+<div class="portada">
+  <div class="etiqueta">CENTRO DE COMERCIO</div>
+  <div class="etiqueta">KIVIN DIRLIAN LÓPEZ GIRALDO</div>
+
+  <div class="etiqueta">PROGRAMA DE FORMACIÓN</div>
+  <div class="valor">TECNÓLOGO EN ANÁLISIS Y DESARROLLO DE SOFTWARE</div>
+  <div class="valor">FICHA 3336142</div>
+
+  <div class="etiqueta">COMPETENCIA / MÓDULO</div>
+  <div class="valor">GA7-220501096-AA4-EV02</div>
+  <div class="valor">GA7-220501096-AA4-EV03</div>
+
+  <div class="etiqueta">INSTRUCTOR</div>
+  <div class="valor">JUAN ANTONIO HERNÁNDEZ ESTRADA</div>
+
+  <div class="etiqueta">REGIONAL</div>
+  <div class="valor">ANTIOQUIA</div>
+
+  <div class="etiqueta">CIUDAD Y FECHA</div>
+  <div class="valor">QUIBDÓ, 04/12/2026</div>
+</div>
+
+<!-- ============================ ÍNDICE ============================ -->
+<h2>Contenido</h2>
+<ul class="indice">
+  <li>1. Enlaces de entrega</li>
+  <li>2. Introducción</li>
+  <li>3. Objetivos</li>
+  <li>4. Descripción del proyecto NexRoute Multi-Modal</li>
+  <li>5. Arquitectura y tecnologías utilizadas</li>
+  <li>6. Componente frontend — Evidencia AA4-EV02</li>
+  <li class="nivel2">6.1. Página de inicio</li>
+  <li class="nivel2">6.2. Cotizador interactivo</li>
+  <li class="nivel2">6.3. Rastreo de envíos</li>
+  <li class="nivel2">6.4. Código del componente frontend</li>
+  <li>7. Sitio web con PHP — Evidencia AA4-EV03</li>
+  <li class="nivel2">7.1. Estructura de archivos</li>
+  <li class="nivel2">7.2. Páginas públicas</li>
+  <li class="nivel2">7.3. API de cotización</li>
+  <li class="nivel2">7.4. Base de datos SQLite</li>
+  <li class="nivel2">7.5. Panel administrativo</li>
+  <li class="nivel2">7.6. Seguridad implementada</li>
+  <li>8. Pruebas realizadas</li>
+  <li>9. Conclusiones</li>
+  <li>10. Recomendaciones</li>
+</ul>
+
+<!-- ============================ ENLACES ============================ -->
+<h2 class="nueva-pagina">1. Enlaces de entrega</h2>
+<p>El proyecto completo se encuentra publicado en un repositorio público de GitHub. Allí el instructor puede revisar el código fuente, las capturas y la documentación técnica.</p>
+<table class="tabla">
+  <tr><th style="width:32%">Recurso</th><th>Enlace</th></tr>
+  <tr><td><strong>Repositorio en GitHub</strong></td><td class="enlace">https://github.com/TU-USUARIO/nexroute-php</td></tr>
+  <tr><td><strong>Sitio en línea (opcional)</strong></td><td class="enlace">https://TU-DOMINIO.com</td></tr>
+  <tr><td><strong>Documentación</strong></td><td class="enlace">README.md y GUIA_PUBLICACION_GITHUB.md incluidos en el repositorio</td></tr>
+</table>
+<div class="aviso">
+  <strong>Importante:</strong> antes de enviar la evidencia, reemplace el enlace de ejemplo por la URL definitiva del repositorio. El repositorio debe ser <strong>público</strong> para que el instructor pueda abrirlo sin iniciar sesión. Si además publica el sitio en un hosting con PHP, registre también esa dirección.
+</div>
+
+<!-- ============================ INTRODUCCIÓN ============================ -->
+<h2>2. Introducción</h2>
+<p>Las evidencias de producto de la guía de aprendizaje 7 solicitan demostrar, por una parte, el componente frontend del proyecto formativo y, por otra, el desarrollo de un sitio web utilizando PHP. Para atender ambas evidencias con un solo entregable coherente, se construyó <strong>NexRoute Multi-Modal</strong>, un sitio web corporativo completo para una empresa ficticia de logística ubicada en Quibdó, Chocó.</p>
+<p>El sitio integra las dos evidencias en una misma aplicación: el <strong>componente frontend</strong> corresponde al módulo público de cotización interactiva y de rastreo de envíos, mientras que el <strong>sitio web con PHP</strong> corresponde a la aplicación completa, con páginas dinámicas, una API interna, una base de datos SQLite y un panel administrativo protegido con sesiones.</p>
+<p>Este documento describe la arquitectura, las funcionalidades, los fragmentos de código más representativos y las pruebas realizadas. Las capturas incluidas se tomaron del sitio en funcionamiento local y permiten verificar visualmente cada módulo.</p>
+
+<!-- ============================ OBJETIVOS ============================ -->
+<h2>3. Objetivos</h2>
+<h3>3.1. Objetivo general</h3>
+<p>Desarrollar un sitio web profesional con PHP que integre un componente frontend interactivo y demuestre el dominio de la programación del lado del servidor, el manejo de formularios, la persistencia de datos y la seguridad básica de una aplicación web.</p>
+<h3>3.2. Objetivos específicos</h3>
+<ul>
+  <li>Diseñar una interfaz pública responsiva con navegación clara y contenido institucional.</li>
+  <li>Implementar un cotizador de envíos que calcule la tarifa en el servidor y la presente sin recargar la página.</li>
+  <li>Habilitar el rastreo de envíos mediante un número de guía.</li>
+  <li>Almacenar los mensajes de contacto y las cotizaciones en una base de datos SQLite.</li>
+  <li>Construir un panel administrativo con autenticación, consulta de mensajes y exportación de datos.</li>
+  <li>Aplicar medidas de seguridad: CSRF, hash de contraseñas, consultas preparadas y escape de salida.</li>
+  <li>Documentar el proyecto y dejarlo listo para publicarse en GitHub.</li>
+</ul>
+
+<!-- ============================ DESCRIPCIÓN ============================ -->
+<h2>4. Descripción del proyecto NexRoute Multi-Modal</h2>
+<p><strong>NexRoute Multi-Modal</strong> es una empresa de transporte y logística que conecta el departamento del Chocó con el resto de Colombia mediante rutas terrestres, aéreas y marítimas. El sitio web presenta la empresa, sus servicios, sus rutas, un módulo de rastreo y un cotizador de tarifas.</p>
+<p>El contenido institucional se centraliza en el archivo <code>includes/config.php</code>, que reúne los datos de la empresa, los servicios, las ciudades, las modalidades de transporte, las rutas destacadas, los indicadores, los testimonios, las preguntas frecuentes y los envíos de demostración. De esta forma, cualquier cambio de contenido se realiza en un solo lugar y se refleja en todas las páginas.</p>
+
+<h3>4.1. Servicios ofrecidos</h3>
+<table class="tabla">
+  <tr><th style="width:22%">Servicio</th><th>Descripción</th><th style="width:18%">Tiempo estimado</th></tr>
+  <tr><td><strong>Carga terrestre</strong></td><td>Flotas propias y aliadas para carga seca, refrigerada y de alto valor.</td><td>2 a 5 días</td></tr>
+  <tr><td><strong>Carga aérea</strong></td><td>Entregas urgentes con conexión a los principales aeropuertos del país.</td><td>1 a 2 días</td></tr>
+  <tr><td><strong>Carga marítima</strong></td><td>Carga consolidada y contenedores por el Pacífico, con conexión a Buenaventura.</td><td>5 a 10 días</td></tr>
+  <tr><td><strong>Almacenamiento</strong></td><td>Bodegas con control de inventario, preparación de pedidos y despacho.</td><td>Permanencia flexible</td></tr>
+</table>
+
+<h3>4.2. Cobertura</h3>
+<p>El cotizador trabaja con catorce ciudades: Quibdó, Medellín, Bogotá, Cali, Pereira, Manizales, Buenaventura, Barranquilla, Cartagena, Santa Marta, Montería, Villavicencio, Pasto y Bucaramanga. Cada ciudad tiene asociada una distancia de referencia y una zona geográfica que alimentan el cálculo de la tarifa.</p>
+
+<!-- ============================ ARQUITECTURA ============================ -->
+<h2>5. Arquitectura y tecnologías utilizadas</h2>
+<p>El proyecto sigue una arquitectura sencilla de tres capas, sin frameworks ni dependencias externas, lo que facilita su comprensión, su ejecución y su publicación.</p>
+<table class="tabla">
+  <tr><th style="width:24%">Capa</th><th>Tecnología</th><th>Responsabilidad</th></tr>
+  <tr><td><strong>Presentación</strong></td><td>HTML5, CSS3, JavaScript ES6</td><td>Interfaz pública, diseño responsivo, menú móvil y consumo de la API.</td></tr>
+  <tr><td><strong>Lógica</strong></td><td>PHP 8</td><td>Plantillas, validación, sesiones, CSRF, cálculo de tarifas y control de acceso.</td></tr>
+  <tr><td><strong>Datos</strong></td><td>SQLite 3 con PDO</td><td>Persistencia de mensajes y cotizaciones.</td></tr>
+</table>
+<p>La comunicación entre el frontend y el backend se realiza mediante <code>fetch</code> contra el endpoint <code>api/cotizar.php</code>, que responde en formato JSON. El servidor valida los datos, calcula la tarifa, guarda el registro y devuelve el resultado para que JavaScript lo pinte en pantalla sin recargar la página.</p>
+
+<!-- ============================ EV02 ============================ -->
+<h2 class="nueva-pagina">6. Componente frontend — Evidencia AA4-EV02</h2>
+<p><span class="etiqueta-ev">GA7-220501096-AA4-EV02</span></p>
+<p>El componente frontend es la interfaz con la que interactúa el usuario final. Está construido con HTML5 semántico, CSS3 y JavaScript vanilla, y cumple con los principios de diseño responsivo, accesibilidad y retroalimentación visual. A continuación se presentan las pantallas principales y el código del módulo de cotización.</p>
+
+<h3>6.1. Página de inicio</h3>
+<p>La página de inicio presenta la propuesta de valor de la empresa, un formulario rápido de cotización, los servicios principales, los indicadores de operación, los testimonios de clientes y las preguntas frecuentes. El encabezado incluye la navegación principal y un botón de llamada a la acción.</p>
+<figure class="captura-corta">
+  <img src="capturas/01-home-hero.jpg" alt="Página de inicio de NexRoute" />
+  <figcaption>Figura 1. Página de inicio del sitio NexRoute Multi-Modal.</figcaption>
+</figure>
+
+<h3>6.2. Cotizador interactivo</h3>
+<p>El cotizador permite seleccionar la ciudad de origen, la ciudad de destino, el peso en kilogramos y la modalidad de transporte. Al enviar el formulario, JavaScript intercepta el evento, valida los campos, envía los datos por <code>fetch</code> al servidor y muestra el resultado sin recargar la página. El panel de resultado discrimina flete, seguro, manejo, distancia, peso, modalidad y tiempo estimado.</p>
+<figure>
+  <img src="capturas/07-cotizador.jpg" alt="Cotizador con resultado calculado" />
+  <figcaption>Figura 2. Cotizador con el resultado de un envío de 18 kg de Quibdó a Bogotá en modalidad aérea.</figcaption>
+</figure>
+
+<h3>6.3. Rastreo de envíos</h3>
+<p>La página de rastreo recibe un número de guía y muestra el estado del envío, los datos del destinatario y una línea de tiempo con los eventos registrados. El sistema incluye tres guías de demostración: <code>NX-2026-001</code>, <code>NX-2026-002</code> y <code>NX-2026-003</code>.</p>
+<figure>
+  <img src="capturas/04b-rastreo-resultado.jpg" alt="Resultado del rastreo de un envío" />
+  <figcaption>Figura 3. Rastreo de la guía NX-2026-001 con su línea de tiempo.</figcaption>
+</figure>
+
+<h3>6.4. Código del componente frontend</h3>
+<p>El siguiente fragmento corresponde al módulo de cotización de <code>assets/js/main.js</code>. Se encarga de validar el formulario, consumir la API, pintar el resultado y controlar los estados de carga y error.</p>
+<pre>const quoteForm = document.getElementById("quote-form");
+
+if (quoteForm) {
+    const resultado = document.getElementById("quote-result");
+    const marcador = document.getElementById("quote-placeholder");
+    const errorGeneral = document.getElementById("quote-error");
+    const boton = quoteForm.querySelector('button[type="submit"]');
+    const textoBoton = boton ? boton.innerHTML : "";
+
+    quoteForm.addEventListener("submit", async (evento) =&gt; {
+        evento.preventDefault();
+        limpiarError();
+
+        if (!quoteForm.reportValidity()) {
+            return;
+        }
+
+        const datos = new FormData(quoteForm);
+
+        if (boton) {
+            boton.disabled = true;
+            boton.innerHTML = "Calculando…";
+        }
+
+        try {
+            const respuesta = await fetch(quoteForm.action, {
+                method: "POST",
+                body: datos,
+                headers: {
+                    "X-Requested-With": "XMLHttpRequest",
+                    Accept: "application/json",
+                },
+            });
+
+            const json = await respuesta.json();
+
+            if (!respuesta.ok || !json.ok) {
+                throw new Error(json.mensaje || "No fue posible calcular la cotización.");
+            }
+
+            pintarResultado(json.cotizacion);
+        } catch (error) {
+            mostrarError(error.message || "Ocurrió un error inesperado.");
+        } finally {
+            if (boton) {
+                boton.disabled = false;
+                boton.innerHTML = textoBoton;
+            }
+        }
+    });
+}</pre>
+<p>La función <code>pintarResultado</code> utiliza el objeto <code>Intl.NumberFormat</code> con configuración regional colombiana para presentar los valores en pesos:</p>
+<pre>const formatearMoneda = (valor) =&gt;
+    new Intl.NumberFormat("es-CO", {
+        style: "currency",
+        currency: "COP",
+        maximumFractionDigits: 0,
+    }).format(Number(valor) || 0);</pre>
+
+<!-- ============================ EV03 ============================ -->
+<h2 class="nueva-pagina">7. Sitio web con PHP — Evidencia AA4-EV03</h2>
+<p><span class="etiqueta-ev">GA7-220501096-AA4-EV03</span></p>
+<p>El sitio web está desarrollado con PHP 8 y organizado en carpetas según su responsabilidad. Las páginas públicas incluyen el encabezado y el pie mediante archivos compartidos, mientras que la lógica reutilizable se concentra en <code>includes/functions.php</code>.</p>
+
+<h3>7.1. Estructura de archivos</h3>
+<table class="tabla">
+  <tr><th style="width:34%">Ruta</th><th>Descripción</th></tr>
+  <tr><td><code>index.php</code></td><td>Página de inicio con hero, servicios, indicadores y preguntas frecuentes.</td></tr>
+  <tr><td><code>servicios.php</code></td><td>Detalle de los cuatro servicios logísticos.</td></tr>
+  <tr><td><code>rutas.php</code></td><td>Rutas destacadas, frecuencias y cobertura.</td></tr>
+  <tr><td><code>rastreo.php</code></td><td>Consulta de envíos por número de guía.</td></tr>
+  <tr><td><code>nosotros.php</code></td><td>Historia, misión, visión y valores corporativos.</td></tr>
+  <tr><td><code>contacto.php</code></td><td>Formulario validado y almacenamiento en SQLite.</td></tr>
+  <tr><td><code>cotizador.php</code></td><td>Interfaz del componente frontend de cotización.</td></tr>
+  <tr><td><code>api/cotizar.php</code></td><td>Endpoint JSON que calcula y registra la cotización.</td></tr>
+  <tr><td><code>admin/</code></td><td>Inicio de sesión, resumen, mensajes y cotizaciones.</td></tr>
+  <tr><td><code>includes/</code></td><td>Configuración, funciones, iconos, cabecera y pie.</td></tr>
+  <tr><td><code>assets/</code></td><td>Hojas de estilo, JavaScript e imágenes.</td></tr>
+  <tr><td><code>data/</code></td><td>Base de datos SQLite generada automáticamente.</td></tr>
+</table>
+
+<h3>7.2. Páginas públicas</h3>
+<p>Las páginas de servicios, rutas, nosotros y contacto mantienen la misma identidad visual y reutilizan la cabecera y el pie. El diseño es responsivo y se adapta a computador, tableta y celular.</p>
+<figure class="figura-doble">
+  <img src="capturas/02b-servicios-top.jpg" alt="Página de servicios" />
+  <figcaption>Figura 4. Página de servicios con el detalle de cada modalidad.</figcaption>
+</figure>
+<figure class="figura-doble">
+  <img src="capturas/03-rutas.jpg" alt="Página de rutas" />
+  <figcaption>Figura 5. Página de rutas y frecuencias.</figcaption>
+</figure>
+
+<h3>7.3. API de cotización</h3>
+<p>El endpoint <code>api/cotizar.php</code> recibe únicamente peticiones <code>POST</code>, valida el token CSRF, comprueba que la ciudad y la modalidad existan, verifica que el peso esté entre 1 y 5.000 kg, calcula la tarifa y guarda el registro. Todas las respuestas se devuelven en JSON con el código HTTP correspondiente.</p>
+<pre>&lt;?php
+declare(strict_types=1);
+
+require_once dirname(__DIR__) . '/includes/functions.php';
+
+header('Content-Type: application/json; charset=utf-8');
+header('X-Content-Type-Options: nosniff');
+header('Cache-Control: no-store');
+
+if ($_SERVER['REQUEST_METHOD'] !== 'POST') {
+    header('Allow: POST');
+    responder(['ok' =&gt; false, 'mensaje' =&gt; 'Método no permitido.'], 405);
+}
+
+$token = isset($_POST['csrf']) ? (string) $_POST['csrf'] : '';
+if (!csrf_valido($token)) {
+    responder([
+        'ok' =&gt; false,
+        'mensaje' =&gt; 'La sesión expiró. Recarga la página e intenta de nuevo.',
+    ], 419);
+}
+
+$origen    = trim((string) ($_POST['origen'] ?? ''));
+$destino   = trim((string) ($_POST['destino'] ?? ''));
+$modalidad = trim((string) ($_POST['modalidad'] ?? ''));
+$peso      = (float) ($_POST['peso'] ?? 0);
+
+if (!isset(CIUDADES[$origen], CIUDADES[$destino], MODALIDADES[$modalidad])) {
+    responder(['ok' =&gt; false, 'mensaje' =&gt; 'Datos no válidos.'], 422);
+}
+
+if ($peso &lt; 1 || $peso &gt; 5000) {
+    responder([
+        'ok' =&gt; false,
+        'mensaje' =&gt; 'El peso debe estar entre 1 y 5.000 kg.',
+    ], 422);
+}
+
+$cotizacion = calcular_cotizacion($origen, $destino, $peso, $modalidad);
+
+$stmt = db()-&gt;prepare(
+    'INSERT INTO cotizaciones
+        (origen, destino, modalidad, peso, precio, dias, creado_en)
+     VALUES
+        (:origen, :destino, :modalidad, :peso, :precio, :dias, :creado_en)'
+);
+$stmt-&gt;execute([
+    ':origen'    =&gt; $origen,
+    ':destino'   =&gt; $destino,
+    ':modalidad' =&gt; $modalidad,
+    ':peso'      =&gt; $peso,
+    ':precio'    =&gt; $cotizacion['total'],
+    ':dias'      =&gt; $cotizacion['dias_texto'],
+    ':creado_en' =&gt; date('Y-m-d H:i:s'),
+]);
+
+responder(['ok' =&gt; true, 'cotizacion' =&gt; $cotizacion]);</pre>
+
+<h3>7.4. Base de datos SQLite</h3>
+<p>La conexión se realiza con PDO y se reutiliza durante toda la petición. En el primer acceso se crean las tablas <code>mensajes</code> y <code>cotizaciones</code>, junto con sus índices, y se insertan registros de demostración para que el panel no aparezca vacío.</p>
+<pre>function db(): PDO
+{
+    static $pdo = null;
+
+    if ($pdo instanceof PDO) {
+        return $pdo;
+    }
+
+    $pdo = new PDO('sqlite:' . DB_RUTA, null, null, [
+        PDO::ATTR_ERRMODE =&gt; PDO::ERRMODE_EXCEPTION,
+        PDO::ATTR_DEFAULT_FETCH_MODE =&gt; PDO::FETCH_ASSOC,
+        PDO::ATTR_EMULATE_PREPARES =&gt; false,
+    ]);
+    $pdo-&gt;exec('PRAGMA foreign_keys = ON');
+    $pdo-&gt;exec('PRAGMA journal_mode = WAL');
+
+    $pdo-&gt;exec(
+        'CREATE TABLE IF NOT EXISTS mensajes (
+            id INTEGER PRIMARY KEY AUTOINCREMENT,
+            nombre TEXT NOT NULL,
+            email TEXT NOT NULL,
+            telefono TEXT,
+            asunto TEXT NOT NULL,
+            mensaje TEXT NOT NULL,
+            estado TEXT NOT NULL DEFAULT "nuevo",
+            creado_en TEXT NOT NULL
+        )'
+    );
+
+    $pdo-&gt;exec(
+        'CREATE TABLE IF NOT EXISTS cotizaciones (
+            id INTEGER PRIMARY KEY AUTOINCREMENT,
+            origen TEXT NOT NULL,
+            destino TEXT NOT NULL,
+            modalidad TEXT NOT NULL,
+            peso REAL NOT NULL,
+            precio INTEGER NOT NULL,
+            dias TEXT NOT NULL,
+            creado_en TEXT NOT NULL
+        )'
+    );
+
+    sembrar_demo($pdo);
+
+    return $pdo;
+}</pre>
+
+<h3>7.5. Panel administrativo</h3>
+<p>El panel permite iniciar sesión, consultar los indicadores del sitio, revisar los mensajes recibidos y consultar el historial de cotizaciones con opción de exportarlo a CSV. El acceso está restringido a usuarios autenticados mediante <code>requerir_admin()</code>.</p>
+<figure class="figura-doble">
+  <img src="capturas/08-admin-login.jpg" alt="Pantalla de inicio de sesión del panel" />
+  <figcaption>Figura 6. Inicio de sesión del panel administrativo.</figcaption>
+</figure>
+<figure class="figura-doble">
+  <img src="capturas/09b-admin-dashboard.jpg" alt="Resumen del panel administrativo" />
+  <figcaption>Figura 7. Resumen del panel con indicadores, últimos mensajes y cotizaciones.</figcaption>
+</figure>
+<figure class="figura-doble">
+  <img src="capturas/10-admin-mensajes.jpg" alt="Bandeja de mensajes" />
+  <figcaption>Figura 8. Bandeja de mensajes recibidos desde el formulario de contacto.</figcaption>
+</figure>
+<figure class="figura-doble">
+  <img src="capturas/11-admin-cotizaciones.jpg" alt="Historial de cotizaciones" />
+  <figcaption>Figura 9. Historial de cotizaciones registradas por la API.</figcaption>
+</figure>
+
+<h3>7.6. Seguridad implementada</h3>
+<table class="tabla">
+  <tr><th style="width:34%">Medida</th><th>Implementación</th></tr>
+  <tr><td><strong>Protección CSRF</strong></td><td>Token aleatorio de 32 bytes almacenado en sesión y verificado con <code>hash_equals</code>.</td></tr>
+  <tr><td><strong>Contraseñas</strong></td><td>Hash bcrypt con costo 12 generado con <code>password_hash</code>.</td></tr>
+  <tr><td><strong>Sesiones</strong></td><td>Regeneración del identificador al autenticar, cookies <code>HttpOnly</code> y <code>SameSite=Lax</code>.</td></tr>
+  <tr><td><strong>Fuerza bruta</strong></td><td>Límite de cinco intentos fallidos por sesión.</td></tr>
+  <tr><td><strong>Inyección SQL</strong></td><td>Consultas preparadas con PDO y parámetros vinculados.</td></tr>
+  <tr><td><strong>XSS</strong></td><td>Escape de salida con <code>htmlspecialchars</code> en la función <code>e()</code>.</td></tr>
+  <tr><td><strong>Spam</strong></td><td>Campo trampa <code>sitio_web</code> oculto para el usuario.</td></tr>
+  <tr><td><strong>Archivos sensibles</strong></td><td>Bloqueo de <code>data/</code>, <code>includes/</code> y <code>sql/</code> con <code>.htaccess</code>.</td></tr>
+</table>
+
+<!-- ============================ PRUEBAS ============================ -->
+<h2>8. Pruebas realizadas</h2>
+<p>Se ejecutaron pruebas funcionales sobre el sitio en funcionamiento local, con el servidor embebido de PHP y la base de datos SQLite. La tabla resume los resultados obtenidos.</p>
+<table class="tabla">
+  <tr><th style="width:5%">N.º</th><th style="width:36%">Prueba</th><th style="width:38%">Resultado esperado</th><th style="width:21%">Estado</th></tr>
+  <tr><td class="centro">1</td><td>Carga de las siete páginas públicas.</td><td>Respuesta HTTP 200 y contenido completo.</td><td>Aprobada</td></tr>
+  <tr><td class="centro">2</td><td>Cotización de 18 kg de Quibdó a Bogotá en modalidad aérea.</td><td>Total de $406.000 COP y tiempo de 1 a 2 días.</td><td>Aprobada</td></tr>
+  <tr><td class="centro">3</td><td>Cotización con peso fuera de rango.</td><td>Respuesta HTTP 422 con mensaje de validación.</td><td>Aprobada</td></tr>
+  <tr><td class="centro">4</td><td>Petición a la API sin token CSRF.</td><td>Respuesta HTTP 419 con aviso de sesión expirada.</td><td>Aprobada</td></tr>
+  <tr><td class="centro">5</td><td>Petición a la API con método GET.</td><td>Respuesta HTTP 405 (método no permitido).</td><td>Aprobada</td></tr>
+  <tr><td class="centro">6</td><td>Envío del formulario de contacto con datos válidos.</td><td>Redirección 302 y registro guardado en SQLite.</td><td>Aprobada</td></tr>
+  <tr><td class="centro">7</td><td>Consulta del mensaje en el panel administrativo.</td><td>El mensaje aparece en la bandeja.</td><td>Aprobada</td></tr>
+  <tr><td class="centro">8</td><td>Acceso al panel sin sesión.</td><td>Redirección 302 a <code>admin/login.php</code>.</td><td>Aprobada</td></tr>
+  <tr><td class="centro">9</td><td>Inicio de sesión con credenciales correctas.</td><td>Redirección al resumen del panel.</td><td>Aprobada</td></tr>
+  <tr><td class="centro">10</td><td>Inicio de sesión con contraseña incorrecta.</td><td>Mensaje de error sin acceso.</td><td>Aprobada</td></tr>
+  <tr><td class="centro">11</td><td>Exportación del historial de cotizaciones.</td><td>Archivo CSV descargado con los registros.</td><td>Aprobada</td></tr>
+  <tr><td class="centro">12</td><td>Creación automática de la base de datos.</td><td>Archivo <code>data/nexroute.sqlite</code> con tablas e índices.</td><td>Aprobada</td></tr>
+  <tr><td class="centro">13</td><td>Rastreo de las guías de demostración.</td><td>Estado y línea de tiempo correctos.</td><td>Aprobada</td></tr>
+  <tr><td class="centro">14</td><td>Visualización en pantalla móvil.</td><td>Menú adaptable y contenido legible.</td><td>Aprobada</td></tr>
+</table>
+
+<h3>8.1. Verificación técnica</h3>
+<ul>
+  <li>Todos los archivos PHP pasaron la verificación de sintaxis con <code>php -l</code> sin errores.</li>
+  <li>El servidor registró respuestas 200 en las páginas públicas y en el panel autenticado.</li>
+  <li>La sesión CSRF se conserva entre peticiones y la API rechaza tokens inválidos.</li>
+  <li>La base de datos almacenó correctamente los mensajes y las cotizaciones de prueba.</li>
+  <li>La exportación CSV se genera con codificación y separador configurados.</li>
+</ul>
+
+<!-- ============================ CONCLUSIONES ============================ -->
+<h2>9. Conclusiones</h2>
+<p>El desarrollo de NexRoute Multi-Modal permitió integrar en un solo producto las dos evidencias de la guía de aprendizaje 7. El componente frontend ofrece una experiencia de usuario completa, con formularios validados, retroalimentación visual inmediata y consumo de una API real. El sitio web con PHP demuestra el manejo del lado del servidor: enrutamiento por archivos, plantillas reutilizables, validación, sesiones, protección CSRF, acceso a datos con PDO y un panel administrativo funcional.</p>
+<p>La separación de responsabilidades —configuración, funciones, vistas y API— facilita el mantenimiento y la comprensión del código. El uso de SQLite simplifica la puesta en marcha, ya que no requiere instalar un servidor de base de datos, y el diseño responsivo garantiza que el sitio se vea correctamente en distintos dispositivos.</p>
+<p>El proyecto queda listo para publicarse en GitHub y para desplegarse en cualquier hosting con PHP. Con ello se cumple el objetivo de entregar un sitio profesional, funcional y documentado, que evidencia las competencias adquiridas en el programa de Análisis y Desarrollo de Software.</p>
+
+<!-- ============================ RECOMENDACIONES ============================ -->
+<h2>10. Recomendaciones</h2>
+<ul>
+  <li>Reemplazar la contraseña de demostración del panel antes de publicar el sitio.</li>
+  <li>Publicar el sitio en un hosting con PHP y HTTPS para proteger las sesiones.</li>
+  <li>Cambiar el enlace de ejemplo del repositorio por la URL definitiva de GitHub.</li>
+  <li>Realizar copias de seguridad periódicas de la base de datos SQLite.</li>
+  <li>Ampliar el panel administrativo con la edición de estados y la eliminación de registros.</li>
+  <li>Integrar un servicio de correo para notificar automáticamente los mensajes recibidos.</li>
+</ul>
+
+<h2>Nota final</h2>
+<p>El código fuente completo, las capturas, el esquema de la base de datos y las instrucciones de instalación y publicación se encuentran en el repositorio de GitHub indicado en la sección 1. El sitio puede ejecutarse en cualquier equipo con PHP 8.1 o superior y no requiere dependencias externas.</p>
+<p>Las capturas presentadas en este informe corresponden al funcionamiento real del sitio en un servidor local, con la base de datos creada automáticamente y las pruebas descritas en la sección 8.</p>
+
+<p class="firma">_____________________________<br />KIVIN DIRLIAN LÓPEZ GIRALDO<br />Aprendiz ADSO — SENA<br />Ficha 3336142</p>
+
+</body>
+</html>

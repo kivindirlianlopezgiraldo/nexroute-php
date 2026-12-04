@@ -1,0 +1,22 @@
+# Dependencias y archivos generados
+/data/*.sqlite
+/data/*.sqlite-*
+/data/*.db
+/data/*.log
+*.log
+
+# Registros temporales
+/tmp/
+/cache/
+
+# Sistema operativo y editores
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.swp
+
+# Entorno local
+.env
+.env.local

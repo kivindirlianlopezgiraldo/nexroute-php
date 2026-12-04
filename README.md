@@ -210,19 +210,20 @@ Las imágenes del funcionamiento están en `docs/capturas/`:
 
 ## 9. Publicación en GitHub
 
-El proyecto se puede publicar como repositorio público. PHP no se ejecuta en GitHub Pages; el repositorio sirve para entregar el código y el sitio se despliega en un hosting con PHP (por ejemplo InfinityFree, 000webhost, Hostinger o un servidor propio).
+El proyecto está publicado como repositorio público en:
+
+<https://github.com/kivindirlianlopezgiraldo/nexroute-php>
+
+PHP no se ejecuta en GitHub Pages; el repositorio sirve para entregar el código y el sitio se despliega en un hosting con PHP (por ejemplo InfinityFree, 000webhost, Hostinger o un servidor propio).
 
 Los pasos detallados están en [`GUIA_PUBLICACION_GITHUB.md`](GUIA_PUBLICACION_GITHUB.md).
 
-Resumen:
+Resumen para actualizar el repositorio:
 
 ```bash
-git init
 git add .
-git commit -m "Sitio web NexRoute Multi-Modal en PHP"
-git branch -M main
-git remote add origin https://github.com/TU-USUARIO/nexroute-php.git
-git push -u origin main
+git commit -m "Descripción del cambio"
+git push
 ```
 
 ---

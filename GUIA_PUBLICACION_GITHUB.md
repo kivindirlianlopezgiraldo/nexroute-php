@@ -2,6 +2,8 @@
 
 Esta guía explica, paso a paso, cómo subir el proyecto a GitHub, cómo comprobarlo y cómo entregar las evidencias **GA7-220501096-AA4-EV02** y **GA7-220501096-AA4-EV03**.
 
+> **Estado:** el proyecto ya está publicado en <https://github.com/kivindirlianlopezgiraldo/nexroute-php>. Las instrucciones siguientes sirven para actualizarlo o para replicarlo en otra cuenta.
+
 ---
 
 ## 1. Antes de empezar
@@ -33,33 +35,39 @@ Si Git pide configurar la identidad:
 
 ```bash
 git config --global user.name "Kivin Dirlian Lopez Giraldo"
-git config --global user.email "su-correo@example.com"
+git config --global user.email "kivindirlianlopezgiraldo@users.noreply.github.com"
 ```
 
 ---
 
-## 3. Crear el repositorio remoto en GitHub
+## 3. Repositorio remoto en GitHub
 
-1. Ingrese a <https://github.com/new>.
-2. Escriba el nombre: `nexroute-php`.
-3. Seleccione **Public**.
-4. **No** marque "Add a README file", "Add .gitignore" ni "Choose a license", porque el proyecto ya los incluye.
-5. Haga clic en **Create repository**.
-6. Copie la URL del repositorio, por ejemplo:
+El repositorio público del proyecto es:
 
 ```
-https://github.com/TU-USUARIO/nexroute-php.git
+https://github.com/kivindirlianlopezgiraldo/nexroute-php
 ```
+
+Se creó sin README, sin `.gitignore` y sin licencia adicionales, porque el proyecto ya incluye esos archivos.
 
 ---
 
 ## 4. Conectar y subir el proyecto
 
-Reemplace `TU-USUARIO` por su usuario real de GitHub:
+Si parte de una copia nueva del proyecto, ejecute:
 
 ```bash
-git remote add origin https://github.com/TU-USUARIO/nexroute-php.git
+git remote add origin https://github.com/kivindirlianlopezgiraldo/nexroute-php.git
+git branch -M main
 git push -u origin main
+```
+
+Para publicar cambios posteriores:
+
+```bash
+git add .
+git commit -m "Descripción del cambio"
+git push
 ```
 
 Si GitHub solicita autenticación, use un **token de acceso personal** (Settings → Developer settings → Personal access tokens → Tokens (classic) → Generate new token, con permiso `repo`).
@@ -91,19 +99,20 @@ git push
 
 ---
 
-## 6. Reemplazar los enlaces de ejemplo
+## 6. Enlaces oficiales de la entrega
 
-Antes de entregar, actualice el enlace en:
+El informe, el README y el archivo `ENLACE_REPOSITORIO.txt` ya apuntan al repositorio definitivo:
 
-1. **`docs/informe-AA4.html`** — tabla de enlaces de entrega (buscar `TU-USUARIO`).
+```
+https://github.com/kivindirlianlopezgiraldo/nexroute-php
+```
+
+Si el repositorio cambia de nombre o de cuenta, actualice el enlace en:
+
+1. **`docs/informe-AA4.html`** — tabla de enlaces de entrega.
 2. **`README.md`** — sección 9.
-3. **`LEEME_PRIMERO.txt`** — instrucciones de la entrega.
-
-Enlace final esperado:
-
-```
-https://github.com/TU-USUARIO/nexroute-php
-```
+3. **`ENLACE_REPOSITORIO.txt`** — archivo de la carpeta de entrega.
+4. **`LEEME_PRIMERO.txt`** — instrucciones de la entrega.
 
 ---
 

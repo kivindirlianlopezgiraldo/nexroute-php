@@ -24,6 +24,8 @@
   table.tabla { width: 100%; border-collapse: collapse; margin: 6pt 0 12pt; font-size: 9.5pt; line-height: 1.35; text-align: left; page-break-inside: auto; }
   table.tabla th { border: 0.75pt solid #7f7f7f; background: #e7e6e6; font-weight: bold; padding: 4pt 6pt; vertical-align: top; }
   table.tabla td { border: 0.75pt solid #7f7f7f; padding: 4pt 6pt; vertical-align: top; }
+  /* Las tablas cortas no se parten entre páginas. */
+  table.tabla-corta { page-break-inside: avoid; }
   .centro { text-align: center; }
   .enlace { word-break: break-all; }
   /* Avisos con borde sencillo. */
@@ -99,8 +101,8 @@
 <!-- ============================ ENLACES ============================ -->
 <h2 class="nueva-pagina">1. Enlaces de entrega</h2>
 <p>El proyecto completo se encuentra publicado en un repositorio público de GitHub. Allí el instructor puede revisar el código fuente, las capturas y la documentación técnica.</p>
-<table class="tabla">
-  <tr><th style="width:32%">Recurso</th><th>Enlace</th></tr>
+<table class="tabla tabla-corta">
+  <thead><tr><th style="width:32%">Recurso</th><th>Enlace</th></tr></thead>
   <tr><td><strong>Repositorio en GitHub</strong></td><td class="enlace">https://github.com/TU-USUARIO/nexroute-php</td></tr>
   <tr><td><strong>Sitio en línea (opcional)</strong></td><td class="enlace">https://TU-DOMINIO.com</td></tr>
   <tr><td><strong>Documentación</strong></td><td class="enlace">README.md y GUIA_PUBLICACION_GITHUB.md incluidos en el repositorio</td></tr>
@@ -135,9 +137,9 @@
 <p><strong>NexRoute Multi-Modal</strong> es una empresa de transporte y logística que conecta el departamento del Chocó con el resto de Colombia mediante rutas terrestres, aéreas y marítimas. El sitio web presenta la empresa, sus servicios, sus rutas, un módulo de rastreo y un cotizador de tarifas.</p>
 <p>El contenido institucional se centraliza en el archivo <code>includes/config.php</code>, que reúne los datos de la empresa, los servicios, las ciudades, las modalidades de transporte, las rutas destacadas, los indicadores, los testimonios, las preguntas frecuentes y los envíos de demostración. De esta forma, cualquier cambio de contenido se realiza en un solo lugar y se refleja en todas las páginas.</p>
 
-<h3>4.1. Servicios ofrecidos</h3>
-<table class="tabla">
-  <tr><th style="width:22%">Servicio</th><th>Descripción</th><th style="width:18%">Tiempo estimado</th></tr>
+<h3 class="nueva-pagina">4.1. Servicios ofrecidos</h3>
+<table class="tabla tabla-corta">
+  <thead><tr><th style="width:22%">Servicio</th><th>Descripción</th><th style="width:18%">Tiempo estimado</th></tr></thead>
   <tr><td><strong>Carga terrestre</strong></td><td>Flotas propias y aliadas para carga seca, refrigerada y de alto valor.</td><td>2 a 5 días</td></tr>
   <tr><td><strong>Carga aérea</strong></td><td>Entregas urgentes con conexión a los principales aeropuertos del país.</td><td>1 a 2 días</td></tr>
   <tr><td><strong>Carga marítima</strong></td><td>Carga consolidada y contenedores por el Pacífico, con conexión a Buenaventura.</td><td>5 a 10 días</td></tr>
@@ -150,8 +152,8 @@
 <!-- ============================ ARQUITECTURA ============================ -->
 <h2>5. Arquitectura y tecnologías utilizadas</h2>
 <p>El proyecto sigue una arquitectura sencilla de tres capas, sin frameworks ni dependencias externas, lo que facilita su comprensión, su ejecución y su publicación.</p>
-<table class="tabla">
-  <tr><th style="width:24%">Capa</th><th>Tecnología</th><th>Responsabilidad</th></tr>
+<table class="tabla tabla-corta">
+  <thead><tr><th style="width:24%">Capa</th><th>Tecnología</th><th>Responsabilidad</th></tr></thead>
   <tr><td><strong>Presentación</strong></td><td>HTML5, CSS3, JavaScript ES6</td><td>Interfaz pública, diseño responsivo, menú móvil y consumo de la API.</td></tr>
   <tr><td><strong>Lógica</strong></td><td>PHP 8</td><td>Plantillas, validación, sesiones, CSRF, cálculo de tarifas y control de acceso.</td></tr>
   <tr><td><strong>Datos</strong></td><td>SQLite 3 con PDO</td><td>Persistencia de mensajes y cotizaciones.</td></tr>
@@ -251,8 +253,8 @@ if (quoteForm) {
 <p>El sitio web está desarrollado con PHP 8 y organizado en carpetas según su responsabilidad. Las páginas públicas incluyen el encabezado y el pie mediante archivos compartidos, mientras que la lógica reutilizable se concentra en <code>includes/functions.php</code>.</p>
 
 <h3>7.1. Estructura de archivos</h3>
-<table class="tabla">
-  <tr><th style="width:34%">Ruta</th><th>Descripción</th></tr>
+<table class="tabla tabla-corta">
+  <thead><tr><th style="width:34%">Ruta</th><th>Descripción</th></tr></thead>
   <tr><td><code>index.php</code></td><td>Página de inicio con hero, servicios, indicadores y preguntas frecuentes.</td></tr>
   <tr><td><code>servicios.php</code></td><td>Detalle de los cuatro servicios logísticos.</td></tr>
   <tr><td><code>rutas.php</code></td><td>Rutas destacadas, frecuencias y cobertura.</td></tr>
@@ -406,9 +408,9 @@ responder(['ok' =&gt; true, 'cotizacion' =&gt; $cotizacion]);</pre>
   <figcaption>Figura 9. Historial de cotizaciones registradas por la API.</figcaption>
 </figure>
 
-<h3>7.6. Seguridad implementada</h3>
-<table class="tabla">
-  <tr><th style="width:34%">Medida</th><th>Implementación</th></tr>
+<h3 class="nueva-pagina">7.6. Seguridad implementada</h3>
+<table class="tabla tabla-corta">
+  <thead><tr><th style="width:34%">Medida</th><th>Implementación</th></tr></thead>
   <tr><td><strong>Protección CSRF</strong></td><td>Token aleatorio de 32 bytes almacenado en sesión y verificado con <code>hash_equals</code>.</td></tr>
   <tr><td><strong>Contraseñas</strong></td><td>Hash bcrypt con costo 12 generado con <code>password_hash</code>.</td></tr>
   <tr><td><strong>Sesiones</strong></td><td>Regeneración del identificador al autenticar, cookies <code>HttpOnly</code> y <code>SameSite=Lax</code>.</td></tr>
@@ -420,10 +422,10 @@ responder(['ok' =&gt; true, 'cotizacion' =&gt; $cotizacion]);</pre>
 </table>
 
 <!-- ============================ PRUEBAS ============================ -->
-<h2>8. Pruebas realizadas</h2>
+<h2 class="nueva-pagina">8. Pruebas realizadas</h2>
 <p>Se ejecutaron pruebas funcionales sobre el sitio en funcionamiento local, con el servidor embebido de PHP y la base de datos SQLite. La tabla resume los resultados obtenidos.</p>
 <table class="tabla">
-  <tr><th style="width:5%">N.º</th><th style="width:36%">Prueba</th><th style="width:38%">Resultado esperado</th><th style="width:21%">Estado</th></tr>
+  <thead><tr><th style="width:5%">N.º</th><th style="width:36%">Prueba</th><th style="width:38%">Resultado esperado</th><th style="width:21%">Estado</th></tr></thead>
   <tr><td class="centro">1</td><td>Carga de las siete páginas públicas.</td><td>Respuesta HTTP 200 y contenido completo.</td><td>Aprobada</td></tr>
   <tr><td class="centro">2</td><td>Cotización de 18 kg de Quibdó a Bogotá en modalidad aérea.</td><td>Total de $406.000 COP y tiempo de 1 a 2 días.</td><td>Aprobada</td></tr>
   <tr><td class="centro">3</td><td>Cotización con peso fuera de rango.</td><td>Respuesta HTTP 422 con mensaje de validación.</td><td>Aprobada</td></tr>
